@@ -1,0 +1,13 @@
+name: fda-data-pipeline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - lxml          # SPL XML parsing (src/parse_xml.py, run_pipeline_auto.sh)
+  - numpy
+  - pandas        # FDALabel CSVs, splits, filter summaries
+  - tqdm
+  - pip:
+      - openai>=1.35.3      # OpenAI / Azure OpenAI (src/llm_client.py, eval_question_quality.py)
+      - anthropic>=0.40     # Claude via src/llm_client.py (prompt caching)

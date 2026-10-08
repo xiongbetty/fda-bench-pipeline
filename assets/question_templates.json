@@ -1,0 +1,38 @@
+{
+  "INDICATIONS AND USAGE": [
+    "What is {drug} used to treat?",
+    "What conditions is {drug} indicated for?"
+  ],
+  "DOSAGE AND ADMINISTRATION": [
+    "What is the recommended dosage regimen of {drug}?",
+    "How should {drug} be administered?"
+  ],
+  "DOSAGE FORMS AND STRENGTHS": [
+    "What dosage forms are available for {drug}?",
+    "What strengths does {drug} come in?"
+  ],
+  "CONTRAINDICATIONS": [
+    "Who should not take {drug}?",
+    "What are the contraindications for {drug}?"
+  ],
+  "WARNINGS AND PRECAUTIONS": [
+    "What important warnings or precautions are associated with {drug}?",
+    "What safety risks are listed for {drug}?"
+  ],
+  "ADVERSE REACTIONS": [
+    "What are the side effects of {drug}?",
+    "What adverse reactions have been reported for {drug}?"
+  ],
+  "DRUG INTERACTIONS": [
+    "What important drug interactions are noted for {drug}?",
+    "Which medications should be avoided with {drug}?"
+  ],
+  "USE IN SPECIFIC POPULATIONS": [
+    "What is known about the use of {drug} in specific populations?",
+    "Are there any population-specific considerations for {drug}?"
+  ],
+  "WARNING: ": [
+    "What serious risks are included in the boxed warning for {drug}?",
+    "What does the boxed warning for {drug} emphasize?"
+  ]
+}
