@@ -26,6 +26,8 @@ LLM calls go through `src/llm_client.py`, which uses the first key it finds:
 Exception: Stage 4 (`src/evaluate/eval_question_quality.py`) always calls OpenAI
 `gpt-4o-mini`, so `OPENAI_API_KEY` must be set for that step.
 
+Paper setup: all questions in the released benchmark were generated and filtered with OpenAI gpt-4o-mini. To reproduce, set only OPENAI_API_KEY (unset ANTHROPIC_API_KEY and the Azure variables).
+
 The examples below build the **test** split in `data/test`. Repeat with `train` / `dev`
 for the other splits. Every step except 3 and 5a–5b runs without an API key.
 
